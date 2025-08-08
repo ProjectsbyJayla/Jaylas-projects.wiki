@@ -1,11 +1,11 @@
 # Zero Trust Architecture
 
-## 📌 Objective
+##  Objective
 Secure all systems using Zero Trust principles: no implicit trust.
 
 ---
 
-## 🔑 Key Actions
+## Key Actions
 1. **Microsegment Internal Systems** – Use Google IAM roles and project boundaries to limit access between resources.
 2. **Enable Google Context-Aware Access** – Restrict access based on device type, location, and other contextual factors.
 3. **Apply MFA & SSO** – Require multi-factor authentication and single sign-on for all users and systems.
